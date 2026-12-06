@@ -1,0 +1,155 @@
+# EOS Energiezentrale – Home Assistant theme
+#
+# Colours follow the branding of the EOS Energiezentrale integration: turquoise energy ring,
+# solar gold and the dark night blue of its panel. Light and dark mode switch with the
+# Home Assistant / browser setting. In light mode the turquoise is darkened (#16737A) so that
+# text and buttons keep a contrast of at least 4.5:1; the original #55C7CB is used on dark.
+# This theme describes the integration; it is not an official Home Assistant design.
+
+EOS Energiezentrale:
+  # Shared shape and typography.
+  ha-card-border-radius: "12px"
+  ha-card-border-width: "1px"
+  ha-dialog-border-radius: "16px"
+  mdc-shape-small: "8px"
+  mdc-shape-medium: "12px"
+  primary-font-family: "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  paper-font-common-base_-_font-family: "var(--primary-font-family)"
+  mdc-typography-font-family: "var(--primary-font-family)"
+
+  modes:
+    light:
+      # Brand
+      primary-color: "#16737A"
+      rgb-primary-color: "22, 115, 122"
+      dark-primary-color: "#0F5A60"
+      light-primary-color: "#D6F1F2"
+      accent-color: "#956400"
+      rgb-accent-color: "149, 100, 0"
+      text-primary-color: "#FFFFFF"
+      text-accent-color: "#FFFFFF"
+
+      # Surfaces and text (as the EOS panel)
+      primary-background-color: "#EEF2F6"
+      secondary-background-color: "#F4F7FB"
+      card-background-color: "#FFFFFF"
+      ha-card-background: "#FFFFFF"
+      ha-card-border-color: "#D4DEE9"
+      ha-card-box-shadow: "none"
+      primary-text-color: "#162231"
+      rgb-primary-text-color: "22, 34, 49"
+      secondary-text-color: "#4F6075"
+      disabled-text-color: "#8A99AB"
+      divider-color: "#D4DEE9"
+      outline-color: "#D4DEE9"
+      code-editor-background-color: "#F4F7FB"
+      markdown-code-background-color: "#F4F7FB"
+      table-row-background-color: "#FFFFFF"
+      table-row-alternative-background-color: "#F4F7FB"
+
+      # Header and sidebar
+      app-header-background-color: "#FFFFFF"
+      app-header-text-color: "#162231"
+      app-header-border-bottom: "1px solid #D4DEE9"
+      sidebar-background-color: "#FFFFFF"
+      sidebar-text-color: "#162231"
+      sidebar-icon-color: "#4F6075"
+      sidebar-selected-text-color: "#16737A"
+      sidebar-selected-icon-color: "#16737A"
+      sidebar-selected-background-color: "#D6F1F2"
+
+      # States
+      state-icon-color: "#16737A"
+      state-icon-active-color: "#956400"
+      state-active-color: "#956400"
+      state-on-color: "#956400"
+      paper-item-icon-color: "#16737A"
+      paper-item-icon-active-color: "#956400"
+      switch-checked-color: "#16737A"
+      switch-checked-button-color: "#16737A"
+      switch-checked-track-color: "#16737A"
+      slider-color: "#16737A"
+      slider-bar-color: "#16737A"
+      success-color: "#277448"
+      warning-color: "#8A5A00"
+      error-color: "#B42318"
+      info-color: "#185DA4"
+
+      # Energy dashboard (colours of the EOS energy flow)
+      energy-solar-color: "#C98A00"
+      energy-grid-consumption-color: "#52677E"
+      energy-grid-return-color: "#9A6FD0"
+      energy-battery-in-color: "#277448"
+      energy-battery-out-color: "#3E9A63"
+      energy-non-fossil-color: "#16737A"
+      energy-gas-color: "#A54723"
+      energy-water-color: "#216DA7"
+
+    dark:
+      # Brand
+      primary-color: "#55C7CB"
+      rgb-primary-color: "85, 199, 203"
+      dark-primary-color: "#2E9EA3"
+      light-primary-color: "#1C3A40"
+      accent-color: "#FFCB62"
+      rgb-accent-color: "255, 203, 98"
+      text-primary-color: "#10151D"
+      text-accent-color: "#10151D"
+
+      # Surfaces and text (as the EOS panel)
+      primary-background-color: "#10151D"
+      secondary-background-color: "#181F2A"
+      card-background-color: "#181F2A"
+      ha-card-background: "#181F2A"
+      ha-card-border-color: "#303C50"
+      ha-card-box-shadow: "none"
+      primary-text-color: "#EEF4FC"
+      rgb-primary-text-color: "238, 244, 252"
+      secondary-text-color: "#A7B6CA"
+      disabled-text-color: "#6B7A8F"
+      divider-color: "#303C50"
+      outline-color: "#303C50"
+      code-editor-background-color: "#202938"
+      markdown-code-background-color: "#202938"
+      table-row-background-color: "#181F2A"
+      table-row-alternative-background-color: "#202938"
+      input-fill-color: "#202938"
+      mdc-text-field-fill-color: "#202938"
+
+      # Header and sidebar
+      app-header-background-color: "#10151D"
+      app-header-text-color: "#EEF4FC"
+      app-header-border-bottom: "1px solid #303C50"
+      sidebar-background-color: "#10151D"
+      sidebar-text-color: "#EEF4FC"
+      sidebar-icon-color: "#A7B6CA"
+      sidebar-selected-text-color: "#55C7CB"
+      sidebar-selected-icon-color: "#55C7CB"
+      sidebar-selected-background-color: "#1C3A40"
+
+      # States
+      state-icon-color: "#55C7CB"
+      state-icon-active-color: "#FFCB62"
+      state-active-color: "#FFCB62"
+      state-on-color: "#FFCB62"
+      paper-item-icon-color: "#55C7CB"
+      paper-item-icon-active-color: "#FFCB62"
+      switch-checked-color: "#55C7CB"
+      switch-checked-button-color: "#55C7CB"
+      switch-checked-track-color: "#55C7CB"
+      slider-color: "#55C7CB"
+      slider-bar-color: "#55C7CB"
+      success-color: "#75DBA0"
+      warning-color: "#FFD27A"
+      error-color: "#FF8A80"
+      info-color: "#8EC5FF"
+
+      # Energy dashboard (colours of the EOS energy flow)
+      energy-solar-color: "#FFCB62"
+      energy-grid-consumption-color: "#9BACC3"
+      energy-grid-return-color: "#C6A7FF"
+      energy-battery-in-color: "#75DBA0"
+      energy-battery-out-color: "#4FBF80"
+      energy-non-fossil-color: "#55C7CB"
+      energy-gas-color: "#FFAC83"
+      energy-water-color: "#7BC9FC"
